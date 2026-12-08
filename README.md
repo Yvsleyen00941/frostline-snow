@@ -24,6 +24,8 @@ Put the line above just before `</body>`, or anywhere in `<head>`. That's all.
 | Squarespace, Ghost, Webflow | Paste it in the site-wide code injection (footer). |
 | Wix | Settings → Custom code (needs a paid plan), add it to all pages, body end. |
 
+Step-by-step guides: [WordPress](https://yorben.me/guides/snow-effect-wordpress/) · [Shopify](https://yorben.me/guides/snow-effect-shopify/) · [Squarespace, Wix, Webflow, Ghost](https://yorben.me/guides/snow-effect-squarespace-wix-webflow/)
+
 Rather host it yourself? Download [`snow.js`](snow.js) and point the `src` at your copy. You can also load it from jsDelivr:
 
 ```html
