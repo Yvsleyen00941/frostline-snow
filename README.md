@@ -57,6 +57,8 @@ One canvas on top of the page, with `pointer-events: none`, so clicks, taps and 
 
 This is the website version of [Frostline](https://yorben.me/frostline/), a free app that lets it snow on your Mac or Windows desktop, with snow piling up on your windows and a fleet of tiny plows that dig you out.
 
+Just want snow on your own screen, no code? [Let it snow](https://yorben.me/let-it-snow/) runs full screen in your browser (press F).
+
 ## License
 
 MIT © Yorben Vander Sleyen
