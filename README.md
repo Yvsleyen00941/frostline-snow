@@ -10,6 +10,8 @@ Paste one line, and snow falls over your site and **piles up on your headings, b
 
 Free (MIT), about 5 KB compressed, no dependencies, no cookies. **[Live demo and setup help → yorben.me/snow](https://yorben.me/snow/)**
 
+Also new: **[Snowfield](https://yorben.me/snowfield/)**, one real map of the world under snow that everybody draws on together.
+
 ![A bakery website at night with snow falling and small piles of snow on the heading, the button, the picture and the cards](media/site.jpg)
 
 ## Install
